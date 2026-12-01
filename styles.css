@@ -403,3 +403,16 @@ html.reveal-print .reveal .slides .pdf-page > section {
   padding: 46px 64px 40px !important;
   box-sizing: border-box !important;
 }
+/* No PDF, rodapé e número do slide sobem para dentro do painel
+   (a página de impressão tem uma margem cinza em volta do slide). */
+html.reveal-print .reveal .footer {
+  bottom: 44px !important;
+}
+html.reveal-print .reveal .slide-number,
+html.reveal-print .reveal .slide-number-pdf {
+  font: 400 13px "Spline Sans Mono", monospace !important;
+  color: var(--suave) !important;
+  background: transparent !important;
+  bottom: 44px !important;
+  right: 40px !important;
+}
