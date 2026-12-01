@@ -1,0 +1,310 @@
+---
+pagetitle: "Participação e Deliberação no Controle Concentrado de Constitucionalidade · Relatório parcial"
+author: "Ulisses Levy Silvério dos Reis"
+lang: pt
+format:
+  revealjs:
+    theme: simple
+    css: styles.css
+    width: 1366
+    height: 768
+    margin: 0.035
+    center: false
+    slide-number: true
+    transition: none
+    background-transition: none
+    incremental: false
+    preview-links: false
+    controls: true
+    progress: false
+    menu: false
+    footer: "Centro de Estudos Constitucionais do STF (CESTF) · Programa CAPES/STF · Edital nº 02/2026"
+include-in-header:
+  - text: |
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;600&family=Spline+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+---
+
+## {.capa .nostretch}
+
+<div class="capa-texto">
+
+<img src="imagens/logo_cestf_azul.svg" alt="Centro de Estudos Constitucionais, Supremo Tribunal Federal" class="capa-logo">
+
+<p class="capa-titulo">Participação e Deliberação no Controle Concentrado de Constitucionalidade</p>
+
+<p class="capa-subtitulo">Amici curiae e volume deliberativo no STF (2011-2025). Relatório parcial de progresso</p>
+
+<dl class="capa-ficha">
+<dt>Pesquisador</dt><dd>Prof. Dr. Ulisses Levy Silvério dos Reis (PPGD/UFERSA), pós-doutorando no CESTF/STF</dd>
+<dt>Supervisão</dt><dd>Profa. Dra. Juliana Neuenschwander Magalhães (PPGD/UFRJ)</dd>
+<dt>Programa</dt><dd>CAPES/STF, Edital nº 02/2026</dd>
+<dt>Data</dt><dd>14 de dezembro de 2026</dd>
+</dl>
+
+</div>
+
+<div class="links-contato"><a href="mailto:ulisseslreis@gmail.com" title="E-mail"><i class="bi bi-envelope"></i></a> <a href="https://lattes.cnpq.br/5041818002534490" title="Lattes" target="_blank"><i class="ai ai-lattes"></i></a> <a href="https://orcid.org/0000-0003-1476-416X" title="ORCID" target="_blank"><i class="ai ai-orcid"></i></a> <a href="https://scholar.google.com/citations?user=6zJErcYAAAAJ&hl=pt-BR" title="Google Scholar" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://www.researchgate.net/profile/Ulisses-Reis-2" title="ResearchGate" target="_blank"><i class="ai ai-researchgate"></i></a> <a href="https://ufersa.academia.edu/UlissesReis" title="Academia.edu" target="_blank"><i class="ai ai-academia"></i></a> <a href="https://github.com/ulisseslsreis" title="GitHub" target="_blank"><i class="bi bi-github"></i></a> <a href="https://www.linkedin.com/in/ulisses-reis-797919247/" title="LinkedIn" target="_blank"><i class="bi bi-linkedin"></i></a> <a href="https://substack.com/@ulissesreis" title="Substack" target="_blank"><i class="bi bi-substack"></i></a> <a href="https://www.instagram.com/ulisseslsreis/" title="Instagram" target="_blank"><i class="bi bi-instagram"></i></a> <a href="https://x.com/ulisseslsreis" title="X" target="_blank"><i class="bi bi-twitter-x"></i></a> <a href="https://www.threads.com/@ulisseslsreis" title="Threads" target="_blank"><i class="bi bi-threads"></i></a> <a href="https://bsky.app/profile/ulissesreis.bsky.social" title="Bluesky" target="_blank"><i class="bi bi-bluesky"></i></a> <a href="https://ulisseslsreis.github.io/" title="Site pessoal" target="_blank"><i class="bi bi-house"></i></a></div>
+
+::: notes
+Abertura rápida, cerca de 15 segundos. Nome, tema e supervisão.
+:::
+
+## A sociedade no STF
+
+- O *amicus curiae* ("amigo da corte") é uma entidade de fora do processo que pede para participar e levar argumentos ao Tribunal.
+
+<div class="destaque">
+<span class="numero">38%</span>
+<span class="texto">das decisões de mérito em controle concentrado entre 2011 e 2025 tiveram ao menos um amicus (1.133 de 2.989)</span>
+</div>
+
+<p class="pergunta">Essa participação muda o julgamento ou é só formal?</p>
+
+::: notes
+Cerca de 1 minuto.
+
+A teoria da sociedade aberta dos intérpretes, de Häberle, diz que a Constituição se interpreta melhor quando mais gente participa. O STF abriu essa porta com o amicus curiae, e a porta é muito usada: quase quatro em cada dez decisões tiveram amicus. A literatura sobre as audiências públicas sugere que essa participação pouco aparece nas decisões. A minha pergunta é se, com os amici, a deliberação do Tribunal muda.
+:::
+
+## Por que mudei a proposta
+
+- **Plano original.** Comparar o que o amicus pede com o que o STF decide.
+
+<div class="destaque">
+<span class="numero">3 em cada 4</span>
+<span class="texto">petições de ingresso só pedem para participar, sem dizer o que querem no mérito</span>
+</div>
+
+- **A saída.** Olhar para o julgamento, não para o pedido.
+
+::: notes
+Cerca de 1 minuto e 15 segundos.
+
+Na proposta original, eu ia comparar a posição de cada amicus com o resultado do julgamento. Para isso, precisava saber o que cada um pedia. A base do STF não registra isso, então fui às petições. Li duas amostras de 80 petições, uma que eu mesmo coletei e outra do arquivo que o STF me forneceu. Nas duas, cerca de três em cada quatro só pedem para ingressar, apresentar memoriais ou fazer sustentação oral, sem dizer de que lado estão. Só uma em cada cinco indica posição de mérito. Com isso, eu só conseguiria medir a correspondência em um quinto dos casos, e num quinto que não é representativo. Então mantive o objeto, as fontes e a pergunta de fundo, mas mudei o que medir. Em vez de procurar o pedido do amicus, passei a medir como o Tribunal julgou.
+
+Reserva: 72% e 75% nas duas amostras; 8% eram imagens sem texto.
+:::
+
+## Com amicus, o STF delibera mais?
+
+<p class="definicao"><em>Volume deliberativo</em> é o quanto o colegiado delibera e fundamenta, em especial os Ministros além do relator.</p>
+
+<div class="cartoes">
+<div class="cartao"><span class="rotulo">Divergência</span><p>A decisão foi unânime ou por maioria?</p></div>
+<div class="cartao ativo"><span class="rotulo">Votos próprios</span><p>Outros Ministros, além do relator, escreveram voto?</p></div>
+<div class="cartao"><span class="rotulo">Precedentes</span><p>Quantas decisões do STF foram citadas?</p></div>
+<div class="cartao"><span class="rotulo">Extensão</span><p>Quão longos são os votos?</p></div>
+</div>
+
+::: notes
+Cerca de 1 minuto.
+
+A pergunta passou a ser se, com amicus, o Tribunal delibera mais. Chamo isso de volume deliberativo, que é o quanto o colegiado discute e fundamenta, sobretudo os Ministros além do relator. Meço isso com quatro sinais lidos no próprio acórdão. O primeiro é se houve divergência. O segundo é se outros Ministros escreveram voto próprio. O terceiro é quantos precedentes do STF foram citados. O quarto é a extensão dos votos. Nenhum deles depende do que o amicus pediu nem de ele ser citado. Cada sinal vira um teste, e são cinco testes ao todo, porque os votos próprios são vistos de duas formas. Hoje vou mostrar um resultado, o dos votos próprios.
+:::
+
+## O que já foi construído
+
+<div class="funil">
+<div class="degrau"><span class="num">4.017</span><div class="barra" style="width:100%">decisões finais em controle concentrado no Corte Aberta (2000-2025)</div></div>
+<div class="degrau"><span class="num">4.003</span><div class="barra" style="width:99.7%">acórdãos baixados (99,7%), cerca de 194 mil páginas lidas por computador</div></div>
+<div class="degrau"><span class="num">3.787</span><div class="barra" style="width:94.3%">decisões de mérito</div></div>
+<div class="degrau final"><span class="num">2.797</span><div class="barra" style="width:69.6%">julgamentos analisados (2011-2025), com os julgamentos conjuntos contados uma vez só</div></div>
+</div>
+
+<p class="nota">Largura das barras proporcional ao número de cada etapa. Toda medida automática foi conferida por leitura humana de amostras.</p>
+
+::: notes
+Cerca de 1 minuto.
+
+Esta é a parte que consumiu a maior parte do tempo até aqui. Parti de todas as decisões finais de controle concentrado registradas no Corte Aberta. Baixei os acórdãos de quase todas, e o computador leu cerca de 194 mil páginas para extrair os quatro sinais. Deixei só as decisões de mérito. Quando o Tribunal julga vários processos juntos, com o mesmo acórdão, contei um julgamento só. A análise começa em 2011, porque antes disso o registro dos amici no Corte Aberta é incompleto. Toda medida feita pelo computador foi conferida por leitura humana de amostras.
+:::
+
+## O teste de hoje: votos próprios
+
+- **Pergunta.** Quando há amicus, é mais comum que ao menos um Ministro, além do relator, escreva voto próprio?
+- **Hipótese.** Sim. Os amici trazem argumentos prontos e tornam mais fácil escrever um voto próprio.
+- **O que conta como voto próprio.** Uma seção de voto de Ministro que não é o relator, com pelo menos **250 palavras** (cerca de uma página). Quem só acompanha o relator não conta.
+
+<p class="rotulo" style="margin:.6em 0 0;">13 cortes testados, em palavras</p>
+
+<div class="regua">
+<span class="marca" style="left:0.00%"><span class="rotulo-marca">100</span></span>
+<span class="marca" style="left:5.56%"><span class="rotulo-marca">150</span></span>
+<span class="marca" style="left:11.11%"><span class="rotulo-marca">200</span></span>
+<span class="marca principal" style="left:16.67%"><span class="rotulo-marca">250</span></span>
+<span class="marca" style="left:22.22%"><span class="rotulo-marca">300</span></span>
+<span class="marca" style="left:27.78%"><span class="rotulo-marca">350</span></span>
+<span class="marca" style="left:33.33%"><span class="rotulo-marca">400</span></span>
+<span class="marca" style="left:44.44%"><span class="rotulo-marca">500</span></span>
+<span class="marca" style="left:55.56%"><span class="rotulo-marca">600</span></span>
+<span class="marca" style="left:66.67%"><span class="rotulo-marca">700</span></span>
+<span class="marca" style="left:77.78%"><span class="rotulo-marca">800</span></span>
+<span class="marca" style="left:88.89%"><span class="rotulo-marca">900</span></span>
+<span class="marca" style="left:100.00%"><span class="rotulo-marca">1.000</span></span>
+</div>
+
+<div class="faixa-rodape">Duas comparações. Com × sem amicus e o número de amici entre os casos com amicus</div>
+
+::: notes
+Cerca de 1 minuto.
+
+Vou mostrar o teste dos votos próprios. A pergunta é se, quando há amicus, é mais comum que outro Ministro, além do relator, escreva voto próprio. A hipótese é que sim, porque os amici trazem argumentos prontos e tornam mais fácil escrever um voto. Para o computador, voto próprio é uma seção de voto de um Ministro que não é o relator com pelo menos 250 palavras, mais ou menos uma página. Quem só acompanha o relator não conta. Como o corte de 250 é uma escolha minha, refiz o teste com treze cortes diferentes, de 100 a 1.000 palavras. Faço duas comparações: julgamentos com e sem amicus, e, entre os que tiveram amicus, se o número de amici importa.
+
+Reserva: 50,1% dos julgamentos têm ao menos um voto próprio. Com 250 palavras sai o menor efeito da presença entre os 13 cortes (de 11,0 a 12,7 pontos).
+:::
+
+## Como comparar com justiça
+
+- **O cuidado.** Casos com amicus não são iguais aos casos sem amicus.
+- **A solução.** Comparar casos parecidos. Na estatística, estas características entram como **variáveis de controle**.
+
+<div class="cartoes" style="grid-template-columns: repeat(5, 1fr); gap: 12px; margin: .3em 0 .9em;">
+<div class="cartao"><p>Relator</p></div>
+<div class="cartao"><p>Ano</p></div>
+<div class="cartao"><p>Tipo de ação e área do direito</p></div>
+<div class="cartao"><p>Ambiente (presencial ou virtual)</p></div>
+<div class="cartao"><p>Liminar, duração, partes e dispositivos impugnados</p></div>
+</div>
+
+<p class="nota" style="font-size:.66em; margin:0 0 .9em;"><strong>Checagem extra.</strong> Somar a realização de audiência pública e o volume de buscas no Google pelo processo quase não muda o resultado. Essas duas medidas de repercussão ficam fora do modelo principal porque podem ser, elas mesmas, efeito da presença de amici.</p>
+
+<div class="faixa-rodape">Mostra associação, não prova de causa</div>
+
+::: notes
+Cerca de 1 minuto.
+
+Comparar direto os casos com e sem amicus seria injusto. É como comparar dois hospitais só pela taxa de mortalidade, sem olhar se um deles recebe os pacientes mais graves. Os casos com amicus tendem a ser diferentes, por exemplo com mais pedidos de liminar e mais ADPFs. Por isso, o modelo estatístico leva em conta essas diferenças. Na linguagem da estatística, elas são as variáveis de controle. Na prática, é como se eu comparasse julgamentos do mesmo relator e do mesmo ano, do mesmo tipo de ação, no mesmo ambiente e com processos parecidos. Mesmo assim, isso mostra associação, não prova de causa. Volto a esse ponto depois do resultado.
+
+Reserva sobre a saliência: com audiência pública e Google Trends no modelo, o efeito da presença passa de 11,0 para 10,8 pontos. Elas ficam fora do modelo principal porque a repercussão do caso pode ser consequência dos próprios amici.
+:::
+
+## Com amicus, mais Ministros escrevem voto próprio
+
+<p class="rotulo-grafico nota" style="font-size:.66em;">Chance de que ao menos um Ministro, além do relator, escreva voto próprio</p>
+
+<div class="duas-colunas">
+<div>
+<div class="grafico-barras">
+<div>
+<div class="barras">
+<div class="barra-v sem"><span class="valor">46%</span><div class="coluna" style="height:152px"></div></div>
+<div class="barra-v com"><span class="valor">57%</span><div class="coluna" style="height:189px"></div></div>
+</div>
+<div class="rotulos-barras"><span>Sem amicus</span><span>Com amicus</span></div>
+</div>
+</div>
+<span class="diferenca" style="display:inline-block; margin-top:18px;">+11 pontos</span>
+</div>
+<div class="figura-modelo">
+<img src="imagens/fig_slide7_probabilidade_predita.png" alt="Probabilidade prevista de voto próprio, sem amicus 45,8% e com amicus 56,8%, com intervalos de confiança de 95%">
+<p class="nota">Saída do modelo. O ponto é a estimativa e a barra horizontal mostra a margem de incerteza (intervalo de confiança de 95%). As margens não se sobrepõem. Eixo de 30% a 70%.</p>
+</div>
+</div>
+
+<p class="nota" style="margin-top:1.1em;">Voto próprio é o voto escrito por Ministro que não é o relator, com pelo menos 250 palavras (cerca de uma página). Estimativa por regressão logística com variáveis de controle, 2011-2025. Barras em escala de 0 a 100%.</p>
+
+::: notes
+Cerca de 1 minuto e 15 segundos.
+
+Este é o resultado de um dos testes. Pergunto se, além do relator, pelo menos um Ministro escreveu voto próprio. Como a pergunta é de sim ou não, usei uma regressão logística, o modelo estatístico próprio para esse tipo de pergunta, com as variáveis de controle que mostrei. Nos julgamentos sem amicus, o voto próprio aparece em cerca de 46% dos casos. Com amicus, sobe para cerca de 57%, uma diferença de 11 pontos. Essa diferença é grande demais para ser obra do acaso. Sem o ajuste pelos controles, ela era ainda maior, de 44% para 61%. Também testei outros tamanhos mínimos de voto, de 100 a 1.000 palavras, e o resultado se mantém em todos.
+
+Reserva: 45,8% e 56,8%; diferença de 11,0 pontos (IC 95% de 7,2 a 14,8; p < 0,001).
+:::
+
+## Quanto mais amici, mais votos próprios
+
+<div class="destaque-dobro"><span class="diferenca">Dobrar o número de amici · +6 pontos</span></div>
+
+<div class="curva">
+<svg viewBox="0 0 900 430" role="img" aria-label="Chance de voto próprio pelo número de amici: 53% com 1, 59% com 2, 67% com 5, 72% com 10 e 77% com 20">
+  <!-- grade horizontal de 0 a 100% -->
+  <line class="grade" x1="80" x2="860" y1="370" y2="370" style="stroke:#22262b;stroke-width:2"/>
+  <line class="grade" x1="80" x2="860" y1="290" y2="290"/>
+  <line class="grade" x1="80" x2="860" y1="210" y2="210"/>
+  <line class="grade" x1="80" x2="860" y1="130" y2="130"/>
+  <line class="grade" x1="80" x2="860" y1="50" y2="50"/>
+  <text class="eixo-texto" x="68" y="375" text-anchor="end">0%</text>
+  <text class="eixo-texto" x="68" y="295" text-anchor="end">25%</text>
+  <text class="eixo-texto" x="68" y="215" text-anchor="end">50%</text>
+  <text class="eixo-texto" x="68" y="135" text-anchor="end">75%</text>
+  <text class="eixo-texto" x="68" y="55" text-anchor="end">100%</text>
+  <!-- linha e pontos: x em escala logarítmica do número de amici -->
+  <polyline class="linha" points="80,200.9 260.5,181.0 499.0,155.8 679.5,138.2 860,122.3"/>
+  <circle class="ponto" cx="80" cy="200.9" r="9"/>
+  <circle class="ponto" cx="260.5" cy="181.0" r="9"/>
+  <circle class="ponto" cx="499.0" cy="155.8" r="9"/>
+  <circle class="ponto" cx="679.5" cy="138.2" r="9"/>
+  <circle class="ponto" cx="860" cy="122.3" r="9"/>
+  <text class="valor" x="80" y="182" text-anchor="middle">53%</text>
+  <text class="valor" x="260.5" y="162" text-anchor="middle">59%</text>
+  <text class="valor" x="499.0" y="137" text-anchor="middle">67%</text>
+  <text class="valor" x="679.5" y="119" text-anchor="middle">72%</text>
+  <text class="valor" x="860" y="103" text-anchor="middle">77%</text>
+  <text class="eixo-texto" x="80" y="396" text-anchor="middle">1</text>
+  <text class="eixo-texto" x="260.5" y="396" text-anchor="middle">2</text>
+  <text class="eixo-texto" x="499.0" y="396" text-anchor="middle">5</text>
+  <text class="eixo-texto" x="679.5" y="396" text-anchor="middle">10</text>
+  <text class="eixo-texto" x="860" y="396" text-anchor="middle">20</text>
+  <text class="titulo-eixo" x="470" y="426" text-anchor="middle">Número de amici no julgamento</text>
+</svg>
+</div>
+
+<p class="nota"><strong>Cada amicus a mais acrescenta um pouco menos que o anterior.</strong> Chance de que ao menos um Ministro, além do relator, escreva voto próprio. Só julgamentos com amicus. Estimativa por regressão logística com variáveis de controle, 2011-2025.</p>
+
+::: notes
+Cerca de 1 minuto e 15 segundos.
+
+Agora olho só os julgamentos que tiveram amicus e pergunto se o número importa. Importa. Com um amicus, a chance de voto próprio é de cerca de 53%. Com cinco, 67%. Com vinte, 77%. A curva sobe, mas vai achatando. Cada amicus a mais acrescenta um pouco menos que o anterior. Uma forma simples de resumir é que dobrar o número de amici se associa a cerca de 6 pontos a mais. Vale lembrar que a maioria dos casos tem poucos amici, e metade deles tem até dois.
+
+Reserva: 52,8%, 59,1%, 67,0%, 72,4% e 77,4%; dobrar o número de amici = 5,7 pontos (IC 95% de 3,6 a 7,8).
+:::
+
+## O que o resultado diz e o que não diz
+
+<div class="colunas-leitura">
+<div class="coluna-leitura diz">
+<span class="rotulo">✓ Diz</span>
+<p>Nos julgamentos com amicus, mais Ministros além do relator escrevem voto próprio.</p>
+<p>A diferença se mantém entre casos parecidos e em vários testes de robustez.</p>
+</div>
+<div class="coluna-leitura nao-diz">
+<span class="rotulo">✗ Não diz</span>
+<p>Que o amicus <em>causa</em> esses votos. Casos importantes podem atrair, ao mesmo tempo, amici e votos.</p>
+<p>Que os votos usam os argumentos dos amici.</p>
+</div>
+</div>
+
+<div class="faixa-rodape">Resultado preliminar. Um de cinco testes.</div>
+
+::: notes
+Cerca de 1 minuto.
+
+Preciso ser cuidadoso com a leitura. O resultado mostra que, quando há amicus, mais Ministros além do relator escrevem voto próprio, mesmo comparando casos parecidos. Ele não mostra que o amicus é a causa. Um caso de grande repercussão pode atrair, ao mesmo tempo, muitos amici e muitos votos, e o modelo não separa totalmente essas duas coisas. Também não mostra que os votos usam os argumentos dos amici, porque não leio o conteúdo dos votos. É um resultado preliminar, de um dos cinco testes do projeto.
+
+Reserva: o plenário virtual registra menos votos próprios (quem só acompanha o relator não aparece no texto), e a comparação já considera o ambiente. O corte de 250 palavras não muda o resultado (de 100 a 1.000).
+:::
+
+## Próximos passos
+
+<div class="linha-tempo">
+<div class="marco"><span class="rotulo quando">até 02/2027</span><p>Concluir os cinco testes</p></div>
+<div class="marco"><span class="rotulo quando">03 a 04/2027</span><p>Base, código e livro de códigos em repositório aberto</p></div>
+<div class="marco"><span class="rotulo quando">04 a 05/2027</span><p>Relatório técnico ao CESTF</p></div>
+<div class="marco"><span class="rotulo quando">05 a 07/2027</span><p>Artigo científico</p></div>
+<div class="marco"><span class="rotulo quando">até 08/2027</span><p>Apresentação em evento e relatório final</p></div>
+</div>
+
+<div class="agradecimento">
+<span class="obrigado">Obrigado!</span>
+<div class="links-contato"><a href="mailto:ulisseslreis@gmail.com" title="E-mail"><i class="bi bi-envelope"></i></a> <a href="https://lattes.cnpq.br/5041818002534490" title="Lattes" target="_blank"><i class="ai ai-lattes"></i></a> <a href="https://orcid.org/0000-0003-1476-416X" title="ORCID" target="_blank"><i class="ai ai-orcid"></i></a> <a href="https://scholar.google.com/citations?user=6zJErcYAAAAJ&hl=pt-BR" title="Google Scholar" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://www.researchgate.net/profile/Ulisses-Reis-2" title="ResearchGate" target="_blank"><i class="ai ai-researchgate"></i></a> <a href="https://ufersa.academia.edu/UlissesReis" title="Academia.edu" target="_blank"><i class="ai ai-academia"></i></a> <a href="https://github.com/ulisseslsreis" title="GitHub" target="_blank"><i class="bi bi-github"></i></a> <a href="https://www.linkedin.com/in/ulisses-reis-797919247/" title="LinkedIn" target="_blank"><i class="bi bi-linkedin"></i></a> <a href="https://substack.com/@ulissesreis" title="Substack" target="_blank"><i class="bi bi-substack"></i></a> <a href="https://www.instagram.com/ulisseslsreis/" title="Instagram" target="_blank"><i class="bi bi-instagram"></i></a> <a href="https://x.com/ulisseslsreis" title="X" target="_blank"><i class="bi bi-twitter-x"></i></a> <a href="https://www.threads.com/@ulisseslsreis" title="Threads" target="_blank"><i class="bi bi-threads"></i></a> <a href="https://bsky.app/profile/ulissesreis.bsky.social" title="Bluesky" target="_blank"><i class="bi bi-bluesky"></i></a> <a href="https://ulisseslsreis.github.io/" title="Site pessoal" target="_blank"><i class="bi bi-house"></i></a></div>
+</div>
+
+::: notes
+Cerca de 45 segundos.
+
+Até fevereiro, concluo os cinco testes. Depois a base, o código e o livro de códigos vão para um repositório aberto, para que o STF e outros pesquisadores possam usar e atualizar. Em seguida vêm o relatório técnico para o CESTF e o artigo. Fecho com a apresentação em evento e o relatório final, em agosto. Obrigado, e fico à disposição para perguntas.
+:::
